@@ -1,0 +1,35 @@
+.btn:before,
+.btn:after {
+    content: "";
+    left: 0px;
+    bottom: 0px;
+    position: absolute;
+}
+
+.btn:after {
+    background-color: white;
+    width: 8px;
+    height: 8px;
+}
+
+.btn:before {
+    width: 14px;
+    height: 14px;
+    clip-path: polygon(40% 0, 100% 0, 100% 60%, 61% 100%, 0 100%, 0 46%);
+}
+
+.btn-blue:before {
+    background-color: rgba(108, 192, 254, 1);
+}
+
+.btn-blue-light:before {
+    background-color: rgba(17, 25, 252, 1);
+}
+
+.btn-black:before {
+    background-color: rgba(229, 231, 235, 1);
+}
+
+.btn-red:before {
+    background-color: rgba(229, 231, 235, 1);
+}

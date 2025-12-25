@@ -1,0 +1,240 @@
+@import "~tailwindcss/base.css";
+
+@import "~tailwindcss/components.css";
+
+@import "~tailwindcss/utilities.css";
+
+@import "button.css";
+
+@font-face {
+    font-family: 'GT Eesti Pro Text';
+    src: url('/fonts/GTEestiProText-Medium.eot');
+    src: local('GT Eesti Pro Text Medium'), local('/fonts/GTEestiProText-Medium'),
+        url('/fonts/GTEestiProText-Medium.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProText-Medium.woff2') format('woff2'),
+        url('/fonts/GTEestiProText-Medium.woff') format('woff'),
+        url('/fonts/GTEestiProText-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'GT Eesti Pro Display';
+    src: url('/fonts/GTEestiProDisplay-Bold.eot');
+    src: local('GT Eesti Pro Display Bold'), local('/fonts/GTEestiProDisplay-Bold'),
+        url('/fonts/GTEestiProDisplay-Bold.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProDisplay-Bold.woff2') format('woff2'),
+        url('/fonts/GTEestiProDisplay-Bold.woff') format('woff'),
+        url('/fonts/GTEestiProDisplay-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'GT Eesti Pro Text';
+    src: url('/fonts/GTEestiProText-Light.eot');
+    src: local('GT Eesti Pro Text Light'), local('/fonts/GTEestiProText-Light'),
+        url('/fonts/GTEestiProText-Light.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProText-Light.woff2') format('woff2'),
+        url('/fonts/GTEestiProText-Light.woff') format('woff'),
+        url('/fonts/GTEestiProText-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'GT Eesti Pro Text Book';
+    src: url('/fonts/GTEestiProText-Book.eot');
+    src: local('GT Eesti Pro Text Book'), local('/fonts/GTEestiProText-Book'),
+        url('/fonts/GTEestiProText-Book.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProText-Book.woff2') format('woff2'),
+        url('/fonts/GTEestiProText-Book.woff') format('woff'),
+        url('/fonts/GTEestiProText-Book.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'GT Eesti Pro Display';
+    src: url('/fonts/GTEestiProDisplay-Thin.eot');
+    src: local('GT Eesti Pro Display Thin'), local('/fonts/GTEestiProDisplay-Thin'),
+        url('/fonts/GTEestiProDisplay-Thin.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProDisplay-Thin.woff2') format('woff2')fie
+        url('/fonts/GTEestiProDisplay-Thin.woff') format('woff'),
+        url('/fonts/GTEestiProDisplay-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'GT Eesti Pro Text';
+    src: url('/fonts/GTEestiProText-Regular.eot');
+    src: local('GT Eesti Pro Text Regular'), local('/fonts/GTEestiProText-Regular'),
+        url('/fonts/GTEestiProText-Regular.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProText-Regular.woff2') format('woff2'),
+        url('/fonts/GTEestiProText-Regular.woff') format('woff'),
+        url('/fonts/GTEestiProText-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'GT Eesti Pro Display';
+    src: url('/fonts/GTEestiProDisplay-Light.eot');
+    src: local('GT Eesti Pro Display Light'), local('/fonts/GTEestiProDisplay-Light'),
+        url('/fonts/GTEestiProDisplay-Light.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProDisplay-Light.woff2') format('woff2'),
+        url('/fonts/GTEestiProDisplay-Light.woff') format('woff'),
+        url('/fonts/GTEestiProDisplay-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'GT Eesti Pro Display';
+    src: url('/fonts/GTEestiProDisplay-UltraBold.eot');
+    src: local('GT Eesti Pro Display UltraBold'), local('/fonts/GTEestiProDisplay-UltraBold'),
+        url('/fonts/GTEestiProDisplay-UltraBold.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProDisplay-UltraBold.woff2') format('woff2'),
+        url('/fonts/GTEestiProDisplay-UltraBold.woff') format('woff'),
+        url('/fonts/GTEestiProDisplay-UltraBold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'GT Eesti Pro Display';
+    src: url('/fonts/GTEestiProDisplay-Medium.eot');
+    src: local('GT Eesti Pro Display Medium'), local('/fonts/GTEestiProDisplay-Medium'),
+        url('/fonts/GTEestiProDisplay-Medium.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProDisplay-Medium.woff2') format('woff2'),
+        url('/fonts/GTEestiProDisplay-Medium.woff') format('woff'),
+        url('/fonts/GTEestiProDisplay-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'GT Eesti Pro Display';
+    src: url('/fonts/GTEestiProDisplay-UltraLight.eot');
+    src: local('GT Eesti Pro Display UltraLight'), local('/fonts/GTEestiProDisplay-UltraLight'),
+        url('/fonts/GTEestiProDisplay-UltraLight.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProDisplay-UltraLight.woff2') format('woff2'),
+        url('/fonts/GTEestiProDisplay-UltraLight.woff') format('woff'),
+        url('/fonts/GTEestiProDisplay-UltraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'GT Eesti Pro Text';
+    src: url('/fonts/GTEestiProText-Bold.eot');
+    src: local('GT Eesti Pro Text Bold'), local('/fonts/GTEestiProText-Bold'),
+        url('/fonts/GTEestiProText-Bold.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProText-Bold.woff2') format('woff2'),
+        url('/fonts/GTEestiProText-Bold.woff') format('woff'),
+        url('/fonts/GTEestiProText-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'GT Eesti Pro Text';
+    src: url('/fonts/GTEestiProText-Thin.eot');
+    src: local('GT Eesti Pro Text Thin'), local('/fonts/GTEestiProText-Thin'),
+        url('/fonts/GTEestiProText-Thin.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProText-Thin.woff2') format('woff2'),
+        url('/fonts/GTEestiProText-Thin.woff') format('woff'),
+        url('/fonts/GTEestiProText-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'GT Eesti Pro Text';
+    src: url('/fonts/GTEestiProText-UltraLight.eot');
+    src: local('GT Eesti Pro Text UltraLight'), local('/fonts/GTEestiProText-UltraLight'),
+        url('/fonts/GTEestiProText-UltraLight.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProText-UltraLight.woff2') format('woff2'),
+        url('/fonts/GTEestiProText-UltraLight.woff') format('woff'),
+        url('/fonts/GTEestiProText-UltraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'GT Eesti Pro Display';
+    src: url('/fonts/GTEestiProDisplay-Regular.eot');
+    src: local('GT Eesti Pro Display Regular'), local('/fonts/GTEestiProDisplay-Regular'),
+        url('/fonts/GTEestiProDisplay-Regular.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/GTEestiProDisplay-Regular.woff2') format('woff2'),
+        url('/fonts/GTEestiProDisplay-Regular.woff') format('woff'),
+        url('/fonts/GTEestiProDisplay-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Nimbus Sans D OT';
+    src: url('/fonts/NimbusSanL-Bol.eot');
+    src: local('Nimbus Sans L Bold'), local('/fonts/NimbusSanL-Bol'),
+        url('/fonts/NimbusSanL-Bol.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/NimbusSanL-Bol.woff2') format('woff2'),
+        url('/fonts/NimbusSanL-Bol.woff') format('woff'),
+        url('/fonts/NimbusSanL-Bol.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Nimbus Sans D OT';
+    src: url('/fonts/NimbusSanL-RegIta.eot');
+    src: local('Nimbus Sans L Regular Italic'), local('/fonts/NimbusSanL-RegIta'),
+        url('/fonts/NimbusSanL-RegIta.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/NimbusSanL-RegIta.woff2') format('woff2'),
+        url('/fonts/NimbusSanL-RegIta.woff') format('woff'),
+        url('/fonts/NimbusSanL-RegIta.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+}
+@font-face {
+    font-family: 'Nimbus Sans D OT';
+    src: url('/fonts/NimbusSanL-BolIta.eot');
+    src: local('Nimbus Sans L Bold Italic'), local('/fonts/NimbusSanL-BolIta'),
+        url('/fonts/NimbusSanL-BolIta.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/NimbusSanL-BolIta.woff2') format('woff2'),
+        url('/fonts/NimbusSanL-BolIta.woff') format('woff'),
+        url('/fonts/NimbusSanL-BolIta.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+}
+@font-face {
+    font-family: 'Nimbus Sans D OT';
+    src: url('/fonts/NimbusSanL-Reg.eot');
+    src: local('Nimbus Sans L Regular'), local('/fonts/NimbusSanL-Reg'),
+        url('/fonts/NimbusSanL-Reg.eot?#iefix') format('embedded-opentype'),
+        url('/fonts/NimbusSanL-Reg.woff2') format('woff2'),
+        url('/fonts/NimbusSanL-Reg.woff') format('woff'),
+        url('/fonts/NimbusSanL-Reg.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+.overlay {
+    position: relative;
+}
+
+/* 1024 -1 so it doesnt show when it hits 1024px */
+@media only screen and (max-width: 1023px) {
+    .overlay:after {
+        content: " ";
+        z-index: 29;
+        display: block;
+        height: 100%;
+        top: 80px;
+        left: 0;
+        right: 0;
+        background: rgba(0, 0, 0, 0.5);
+        pointer-events: none;
+        position: fixed;
+    }
+}
+
+.rounded-t-lg {
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}

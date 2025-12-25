@@ -1,0 +1,35 @@
+id: 18100
+name: tachines
+environments:
+    production:
+        memory: 1024
+        cli-memory: 512
+        cli-timeout: 600
+        storage: tachines-s3-prod
+        database: tachines-dbase-prod
+        runtime: php-8.0
+        queue-memory: 2048
+        queue-timeout: 900
+        domain: tachines.com
+        build:
+            - 'composer install --no-dev --classmap-authoritative'
+            - 'php artisan event:cache && php artisan cache:clear'
+            - 'npm install && npm run prod && rm -rf node_modules'
+        deploy:
+            - 'php artisan migrate --force'
+    staging:
+        memory: 1024
+        cli-memory: 512
+        cli-timeout: 600
+        storage: tachines-s3-dev
+        database: tachines-dbase
+        runtime: php-8.0
+        queue-memory: 2048
+        queue-timeout: 900
+        domain: testtachines.com
+        build:
+            - 'composer install --no-dev --classmap-authoritative'
+            - 'php artisan event:cache && php artisan cache:clear'
+            - 'npm install && npm run prod && rm -rf node_modules'
+        deploy:
+            - 'php artisan migrate --force'
